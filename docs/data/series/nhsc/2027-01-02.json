@@ -1,1 +1,1 @@
-{"venue":"nhsc","date":"2027-01-02","areas":["gym","swim"],"open_from":"08:00","open_to":"22:00","points":[]}
+{"venue":"nhsc","date":"2027-01-02","areas":["gym","swim"],"open_from":"08:00","open_to":"22:00","points":[{"ts":"2027-01-02T08:00:00+08:00","gym":32,"swim":65}]}
